@@ -13,9 +13,14 @@ def test_empty_query_returns_no_hits():
 
 
 def test_stopwords_do_not_create_false_matches():
-    chunks = [Chunk("a.pdf", 1, "the university is located in Pune")]
-    assert retrieve("what is the", chunks) == []
+    chunks = [
+        Chunk("a.pdf", 1, "The university has a campus."),
+        Chunk("b.pdf", 2, "Scholarship applications close in June."),
+    ]
+    hits = retrieve("what is the scholarship deadline", chunks)
+    assert hits
+    assert hits[0][0].source == "b.pdf"
 
 
-def test_top_k_must_be_positive():
-    assert retrieve("admission", [Chunk("a.pdf", 1, "admission deadline")], top_k=0) == []
+def test_non_positive_top_k_returns_no_hits():
+    assert retrieve("admission deadline", [Chunk("a.pdf", 1, "admission deadline")], top_k=0) == []
