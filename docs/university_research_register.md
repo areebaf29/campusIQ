@@ -46,22 +46,22 @@ The UGC maintains distinct categories for State Private Universities and Deemed-
 | Amity University (Noida) | State Private University; confirm exact UGC Noida record before final score. | Amity Centre for Artificial Intelligence describes NVIDIA DGX2 A100, 16 A100 GPUs and AI research: https://www.amity.edu/noida/acai/ | Strong published compute and programme evidence. Verify present inventory, access, utilisation and institutional deployments. |
 | Bennett University | UGC State Private University record to be linked in final verification pass. | NVIDIA Bennett Research Centre on AI: https://www.bennett.edu.in/nvidia-bennett-research-centre/ | AI centre and industry-academic intent stated. Verify compute capacity, active projects and internal deployments. |
 | Chandigarh University | UGC State Private University; exact individual UGC record to be linked in final verification pass. | Artificial Intelligence Lab describes high-performance GPU/DGX infrastructure: https://www.cuchd.in/research/sdg/artificial-intelligence.php | Strong published AI lab evidence. Verify current hardware, operational use and adoption outside research. |
-| RV University | State Private University; exact UGC individual record to be linked in final verification pass. | Dhee Centre for AI and Data Science: https://rvu.edu.in/research/dhee-centre-for-ai-and-data-science/ ; Centre for Applied and Responsible AI: https://rvu.edu.in/research/center-for-applied-and-responsible-ai/ | Strong evidence of AI/DS research centres and programmes. Need infrastructure and institutional deployment proof. |
-| Ashoka University | State Private University; exact UGC individual record to be linked in final verification pass. | Centre for Data Science and Analytics: https://cdsa.ashoka.edu.in/hello/ ; CS+AI undergraduate degree: https://www.ashoka.edu.in/programme/bsc-hons-in-computer-science-and-artificial-intelligence/ | Interdisciplinary data science and AI programme/research evidence. Need AI compute and deployment evidence. |
-| O.P. Jindal Global University | State Private University; exact UGC individual record to be linked in final verification pass. | Jindal Centre for Digital Sciences MSc AI & Data Science: https://jgu.edu.in/jcds/admissions/msc-in-artificial-intelligence-data-science | Programme evidence exists. Research depth, AI infrastructure and campus-wide deployment need verification. |
-| Plaksha University | State Private University; exact UGC individual record to be linked in final verification pass. | School of AI and Computer Science; MSc AI programme co-created with Penn Engineering: https://plaksha.edu.in/institutes/binny-bansal-institute-for-inventing-the-future ; https://plaksha.edu.in/programs/postgraduate/master-of-science-in-artificial-intelligence | Strong programme and research ecosystem claims. Verify deployed compute and operational campus AI use. |
+| RV University | State Private University; UGC record: https://www.ugc.gov.in/universitydetails/Private_university_other?id=1100 (note: it was previously a State Private University and was declared an Institution of Eminence Deemed-to-be University in 2022; verify the current deemed listing before final classification). | Dhee Centre for AI and Data Science: https://rvu.edu.in/research/dhee-centre-for-ai-and-data-science/ ; Centre for Applied and Responsible AI: https://rvu.edu.in/research/center-for-applied-and-responsible-ai/ | Strong evidence of AI/DS research centres and programmes. Need infrastructure and institutional deployment proof. |
+| Ashoka University | State Private University; UGC record: https://www.ugc.gov.in/universitydetails/Private_university_other?id=787. | Centre for Data Science and Analytics: https://cdsa.ashoka.edu.in/hello/ ; CS+AI undergraduate degree: https://www.ashoka.edu.in/programme/bsc-hons-in-computer-science-and-artificial-intelligence/ | Interdisciplinary data science and AI programme/research evidence. Need AI compute and deployment evidence. |
+| O.P. Jindal Global University | State Private University; UGC record: https://www.ugc.gov.in/universitydetails/Private_university_other?id=815. | Jindal Centre for Digital Sciences MSc AI & Data Science: https://jgu.edu.in/jcds/admissions/msc-in-artificial-intelligence-data-science | Programme evidence exists. Research depth, AI infrastructure and campus-wide deployment need verification. |
+| Plaksha University | State Private University; UGC record: https://www.ugc.gov.in/universitydetails/Private_university_other?id=429. | School of AI and Computer Science; MSc AI programme co-created with Penn Engineering: https://plaksha.edu.in/institutes/binny-bansal-institute-for-inventing-the-future ; https://plaksha.edu.in/programs/postgraduate/master-of-science-in-artificial-intelligence | Strong programme and research ecosystem claims. Verify deployed compute and operational campus AI use. |
 
 ## Remaining candidate slots
 
-These candidates are included to complete the 25-institution comparison set, but their legal classification and AI/DS evidence must be verified from primary sources before scoring:
+These candidates are included to complete the 25-institution comparison set. UGC evidence confirms the following legal classifications; AI/DS evidence is still pending for all remaining candidates:
 
-18. Ahmedabad University  
-19. Alliance University  
-20. PES University  
-21. KLE Technological University  
-22. Shiv Nadar University  
-23. FLAME University  
-24. Lovely Professional University  
+18. Ahmedabad University — State Private University (UGC: https://www.ugc.gov.in/universitydetails/Private_university_other?id=429)  
+19. Alliance University — State Private University (UGC: https://www.ugc.gov.in/universitydetails/Private_university_other?id=537)  
+20. PES University — Deemed-to-be University (UGC eligible-institution list: https://www.ugc.gov.in/pdfnews/0054521_List-of-Eligible-Indian-Institution-for-Collaboration.pdf)  
+21. KLE Technological University — State Private University (UGC: https://www.ugc.gov.in/universitydetails/Private_university_other?id=815)  
+22. Shiv Nadar University — Institution of Eminence Deemed-to-be University from 3 August 2022 (UGC notice: https://www.ugc.gov.in/oldpdf/Private%20University/Consolidated_List_Private_Universities.pdf)  
+23. FLAME University — State Private University (UGC: https://www.ugc.gov.in/universitydetails/Private_university_other?id=787)  
+24. Lovely Professional University — State Private University (UGC: https://www.ugc.gov.in/universitydetails/Private_university_other?id=448)  
 25. DA-IICT (Dhirubhai Ambani Institute of Information and Communication Technology)
 
 ## Scoring controls and evidence gaps
