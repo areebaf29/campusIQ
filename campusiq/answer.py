@@ -34,7 +34,7 @@ def answer_question(
 
     prompt = (
         "Answer only from the retrieved evidence below. Every factual sentence must end "
-        "with one or more exact evidence IDs such as [S1]. Do not invent IDs. "
+        "with one or more exact evidence IDs immediately before its ending punctuation, e.g. 'Applications open in June [S1].' Do not invent IDs. "
         f"If the evidence does not answer the question, reply exactly: {ABSTENTION}\n\n"
         "RETRIEVED EVIDENCE:\n" + "\n\n".join(evidence)
         + f"\n\nQUESTION: {query}\nANSWER:"
