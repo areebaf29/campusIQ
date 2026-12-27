@@ -31,6 +31,15 @@ def read_questions(path: Path) -> list[dict]:
     ids = [row["question_id"].strip() for row in rows]
     if len(set(ids)) != 25:
         raise ValueError("Question IDs must be unique.")
+    category_counts = {
+        category: sum(row["category"].strip().lower() == category for row in rows)
+        for category in ("answerable", "unanswerable")
+    }
+    if category_counts != {"answerable": 15, "unanswerable": 10}:
+        raise ValueError(
+            "The assignment benchmark requires exactly 15 answerable and 10 unanswerable questions; "
+            f"found {category_counts}."
+        )
     for row in rows:
         if not row["question"].strip():
             raise ValueError(f"{row['question_id']}: question is blank.")
